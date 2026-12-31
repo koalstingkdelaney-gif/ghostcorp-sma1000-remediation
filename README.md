@@ -65,6 +65,7 @@ against the pre-patch state.**
 - **`hunt-checklist.md`** — a standalone one-page indicators-of-compromise
   checklist an admin can work through in under an hour.
 - **`notify-email.md`** — the notification sent to SonicWall PSIRT and CISA
+- **`system/v2/`** — the Universal Zero-Day / KEV Remediation System v2: a runnable orchestrator that automates this pipeline (intake → find → close → copy → hunt → patch → verify → report) for any KEV-class vulnerability.
   offering this kit as a free public resource.
 
 ## Who this is for
